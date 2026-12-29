@@ -1,0 +1,3 @@
+python-telegram-bot[webhooks,job-queue]>=21
+pillow
+tzdata
